@@ -4,6 +4,6 @@ namespace KanbanAPI.Models;
 
 public class ApplicationUser : IdentityUser
 {
-    public virtual ICollection<BoardMember> BoardMemberships { get; set; } = new List<BoardMember>()
-        
+    public virtual ICollection<BoardMember> BoardMemberships { get; set; } = new List<BoardMember>();
+
 }

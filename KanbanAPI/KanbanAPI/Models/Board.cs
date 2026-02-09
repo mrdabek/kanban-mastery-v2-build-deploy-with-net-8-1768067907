@@ -16,9 +16,7 @@ namespace  KanbanAPI.Models
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
         public DateTime? UpdatedAt { get; set; }
 
-        public virtual ICollection<Column> Columns { get; set; } = new List<Column>();
-        public virtual ICollection<BoardMember> Members { get; set; } = new List<BoardMember>();
-        
-
+        public ICollection<Column> Columns { get; set; } = new List<Column>();
+        public ICollection<BoardMember> Members { get; set; } = new List<BoardMember>();
     }
 }

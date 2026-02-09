@@ -8,15 +8,13 @@ public class BoardMember
     
     [Required]
     public string UserId { get; set; } = string.Empty;
-
-    public virtual ApplicationUser User { get; set; } = null!;
+    public ApplicationUser User { get; set; } = null!;
         
     public int BoardId { get; set; }
-    public virtual Board Board { get; set; } = null!;
+    public Board Board { get; set; } = null!;
     
     [Required]
-    [StringLength(50)]
-    public string Role { get; set; } = "Member";
+    public BoardRole Role { get; set; } = BoardRole.Member;
     
     public DateTime JoinedAt { get; set; } = DateTime.UtcNow;
     

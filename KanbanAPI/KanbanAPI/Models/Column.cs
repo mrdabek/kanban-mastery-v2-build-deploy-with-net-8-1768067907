@@ -13,9 +13,8 @@ public class Column
     public int Position { get; set; }
     
     public int BoardId { get; set; }
-    public virtual Board Board { get; set; } = null!;
+    public Board Board { get; set; } = null!;
     
-    public virtual ICollection<Card> Cards { get; set; } = new List<Card>();
-    
+    public ICollection<Card> Cards { get; set; } = new List<Card>();
     
 }

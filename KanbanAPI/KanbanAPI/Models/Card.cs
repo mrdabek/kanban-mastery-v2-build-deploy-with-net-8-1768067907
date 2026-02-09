@@ -15,14 +15,13 @@ public class Card
     public int Position    { get; set; }
     
     public int ColumnId {get; set; }
-    public virtual Column Column { get; set; } = null!;
+    public Column Column { get; set; } = null!;
     
     public string? CreatedByUserId { get; set; }
-    public virtual ApplicationUser? CreatedBy {get; set; }
+    public ApplicationUser? CreatedBy {get; set; }
     
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
     public DateTime UpdatedAt { get; set; } 
     
     public DateTime? DueDate { get; set; }
-
 }

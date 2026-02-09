@@ -12,6 +12,7 @@ public class Card
     [StringLength(2000)]
     public string? Description { get; set; } 
     
+    [Range(0, int.MaxValue, ErrorMessage = "Position must be non-negative")]
     public int Position    { get; set; }
     
     public int ColumnId {get; set; }

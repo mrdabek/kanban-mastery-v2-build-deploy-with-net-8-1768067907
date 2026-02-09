@@ -10,6 +10,7 @@ public class Column
     [StringLength(100)]
     public string Name { get; set; } = string.Empty;
     
+    [Range(0, int.MaxValue, ErrorMessage = "Position must be non-negative")]
     public int Position { get; set; }
     
     public int BoardId { get; set; }
